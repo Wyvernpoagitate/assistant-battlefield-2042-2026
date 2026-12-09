@@ -1,0 +1,8 @@
+# pmfm-aa06f3
+node_modules/
+Thumbs.db
+*.gem
+.bundle/
+target/
+*.tsbuildinfo
+# 7j2c-af81
