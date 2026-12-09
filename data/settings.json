@@ -1,0 +1,15 @@
+{
+  "build": "pmfm-aa06f3",
+  "stack": [
+    "ruby",
+    "typescript",
+    "rust"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 840,
+  "rev": "3zuq-b307"
+}
