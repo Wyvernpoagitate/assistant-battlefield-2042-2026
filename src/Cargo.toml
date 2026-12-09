@@ -1,0 +1,7 @@
+[package]
+name = "assistant_battlefield_2042_2026"
+version = "0.4.13"
+edition = "2021"
+
+[dependencies]
+# h7ct-6414
